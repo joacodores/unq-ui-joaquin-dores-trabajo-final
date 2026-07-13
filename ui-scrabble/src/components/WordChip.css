@@ -1,0 +1,10 @@
+.word-chip {
+  display: inline-block;
+  background: #ede0ff;
+  color: var(--color-primary);
+  border: 1px solid #c4a0f0;
+  border-radius: var(--radius);
+  padding: 4px 10px;
+  font-size: 14px;
+  font-weight: 500;
+}

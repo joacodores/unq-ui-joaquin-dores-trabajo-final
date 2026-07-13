@@ -1,0 +1,21 @@
+.main-button {
+  padding: 10px 24px;
+  background: rgb(84, 31, 207);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.15s;
+}
+
+.main-button:hover:not(.disabled) {
+  background: rgb(42, 16, 103);;
+}
+
+.main-button.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

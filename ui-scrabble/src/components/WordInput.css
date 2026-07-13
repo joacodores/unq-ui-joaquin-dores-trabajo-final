@@ -1,0 +1,48 @@
+.word-input {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.word-input__hint {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.word-input__hint strong {
+  color: var(--color-primary);
+  font-size: 16px;
+}
+
+.word-input__row {
+  display: flex;
+  gap: 8px;
+}
+
+.word-input__row .main-button {
+  width: auto;
+  padding: 10px 20px;
+  flex-shrink: 0;
+}
+
+.word-input__field {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 15px;
+  color: var(--color-text);
+  background: white;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.word-input__field:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(84, 31, 207, 0.15);
+}
+
+.word-input__field:disabled {
+  background: #f0eca0;
+  cursor: not-allowed;
+}

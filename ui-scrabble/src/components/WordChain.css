@@ -1,0 +1,17 @@
+.word-chain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.word-chain__item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.word-chain__arrow {
+  color: var(--color-text-muted);
+  font-size: 14px;
+}

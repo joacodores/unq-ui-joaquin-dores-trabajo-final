@@ -1,0 +1,26 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-bg: #211235;
+  --color-card: #cdc557;
+  --color-surface: #faffaf;
+  --color-primary: #541fcf;
+  --color-primary-hover: #2a1067;
+  --color-danger: #c0392b;
+  --color-success: #16a34a;
+  --color-text: #1a1611;
+  --color-text-muted: #5a5220;
+  --color-border: #b8b24e;
+  --radius: 8px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
